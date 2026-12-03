@@ -763,31 +763,35 @@
       "award": ""
     },
     {
-      "title": "After the Visitors",
+      "title": "Alex Vaughn",
       "brand": "",
       "client": "",
-      "description": "A documentary on overtourism and its impact on local communities in Copenhagen, Lisbon, and Mexico City.",
+      "description": "",
       "contributions": [
-        "[Your role, e.g. Director, DP, Editor]",
-        "[What you did on it]"
+        "Shot the piece",
+        "Edited it",
+        "Color corrected it"
       ],
-      "role": "",
+      "role": "DP, Editor & Colorist",
       "year": "",
       "views": "",
       "viewsEstimated": false,
       "episodeCount": 0,
       "episodeCountEstimated": false,
       "disciplines": [
-        "filmmaker"
+        "filmmaker",
+        "colorist"
       ],
       "still": "",
       "loop": "",
       "embed": "",
-      "file": "AFTER_THE_VISITORS_RC1.prproj",
+      "file": "ALEX_VAUGHN_v1.mov",
       "tc": "",
       "hero": false,
       "episodes": [],
-      "award": ""
+      "award": "",
+      "link": "https://f.io/JGlcjrbD",
+      "linkLabel": "Watch on Frame.io"
     },
     {
       "title": "Transmissions from the Bay",
