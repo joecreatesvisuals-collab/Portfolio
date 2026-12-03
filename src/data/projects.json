@@ -679,10 +679,10 @@
       "client": "Independent",
       "description": "An independent short documentary that won an HBO award for Best Short Documentary.",
       "contributions": [
-        "[Your role, e.g. Director, DP, Editor]",
-        "[What you did on it]"
+        "Director of Photography: shot the film",
+        "Editor: cut the film from first assembly to final"
       ],
-      "role": "",
+      "role": "Director of Photography & Editor",
       "year": "",
       "views": "",
       "viewsEstimated": false,
