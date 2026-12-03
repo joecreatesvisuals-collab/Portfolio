@@ -148,6 +148,12 @@ for (const p of projects) {
               {p.year && <li>{p.year}</li>}
               {p.award && <li class="v-award">★ {p.award}</li>}
             </ul>
+            {p.link && (
+              <a class="v-link" href={p.link} target="_blank" rel="noopener">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 5l12 7-12 7z"/></svg>
+                {p.linkLabel || 'Watch the film'}
+              </a>
+            )}
             {p.description && (
               <section class="v-sec">
                 <h3>{d.slug === 'post' ? 'About the show' : 'About the project'}</h3>
@@ -266,7 +272,9 @@ for (const p of projects) {
   .reel iframe, .reel-empty {
     width: 100%; aspect-ratio: 16 / 9; border: 0; border-radius: 14px; background: #000;
   }
-  .reel-out { display: inline-block; margin-top: 16px; font-size: 14px; color: var(--text-2); text-decoration: underline; text-underline-offset: 4px; }
+  .v-link { display: inline-flex; align-items: center; gap: 8px; align-self: flex-start; margin: 4px 0 8px; padding: 10px 18px; border-radius: 999px; background: #fff; color: #000; font-size: 14px; font-weight: 600; text-decoration: none; }
+  .v-link:hover { opacity: .85; }
+  .reel-out {display: inline-block; margin-top: 16px; font-size: 14px; color: var(--text-2); text-decoration: underline; text-underline-offset: 4px; }
   .reel-empty { display: grid; place-items: center; color: var(--text-3); font-size: 14px; padding: 24px; text-align: center; border: 1px dashed var(--line-2); background: var(--bg-2); }
 
   .viewer {

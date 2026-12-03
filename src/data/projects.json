@@ -692,14 +692,16 @@
         "filmmaker",
         "colorist"
       ],
-      "still": "",
+      "still": "/media/black-girl-church.jpg",
       "loop": "",
       "embed": "",
       "file": "BLACK_GIRL_CHURCH_RC2.prproj",
       "tc": "",
       "hero": true,
       "episodes": [],
-      "award": "HBO Award, Best Short Documentary"
+      "award": "HBO Award, Best Short Documentary",
+      "link": "https://blackgirlchurch.com",
+      "linkLabel": "Watch at blackgirlchurch.com"
     },
     {
       "title": "Roads to Roam: Alaska",
