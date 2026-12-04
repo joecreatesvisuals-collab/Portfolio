@@ -904,15 +904,14 @@
       "award": ""
     },
     {
-      "title": "Have Fun Edits",
+      "title": "Vibey Edits",
       "brand": "",
       "client": "",
-      "description": "[Short description of Have Fun Edits]",
+      "description": "Short-form edits from my Instagram Reels.",
       "contributions": [
-        "[What you edited, e.g. series name, episodes]",
-        "[Your role and what you did on it]"
+        "Edited short-form pieces for Instagram Reels"
       ],
-      "role": "",
+      "role": "Editor",
       "year": "",
       "views": "",
       "viewsEstimated": false,
@@ -924,11 +923,13 @@
       "still": "",
       "loop": "",
       "embed": "",
-      "file": "HAVE_FUN_EDITS_EDIT_v1.mov",
+      "file": "VIBEY_EDITS_v1.mov",
       "tc": "",
       "hero": false,
       "episodes": [],
-      "award": ""
+      "award": "",
+      "link": "https://www.instagram.com/maraudr_/reels/",
+      "linkLabel": "Watch on Instagram"
     },
     {
       "title": "Variety: Making a Scene",
