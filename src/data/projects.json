@@ -973,11 +973,11 @@
       "client": "Figurati Designs",
       "description": "Edits for Figurati Designs, the client behind the Roads to Roam motorcycle series.",
       "contributions": [
-        "[What you edited, e.g. series name, episodes]",
-        "[Your role and what you did on it]"
+        "Edited every episode of the Roads to Roam: Alaska series for Figurati Designs",
+        "Cut and released episodes daily from the road"
       ],
-      "role": "",
-      "year": "",
+      "role": "Editor",
+      "year": "2026",
       "views": "",
       "viewsEstimated": false,
       "episodeCount": 0,
@@ -987,7 +987,7 @@
       ],
       "still": "/media/figurati-designs.jpg",
       "loop": "",
-      "embed": "",
+      "embed": "https://www.youtube.com/embed/videoseries?list=PLVSyCsoPIwBs",
       "file": "FIGURATI_DESIGNS_EDIT_v1.mov",
       "tc": "",
       "hero": false,
