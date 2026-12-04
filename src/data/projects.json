@@ -866,15 +866,32 @@
       "episodeCount": 0,
       "episodeCountEstimated": false,
       "disciplines": [
-        "editing"
+        "filmmaker"
       ],
-      "still": "",
+      "still": "/media/blm-protests.jpg",
       "loop": "",
-      "embed": "",
-      "file": "BLM_PROTESTS_EDIT_v1.mov",
+      "embed": "https://www.instagram.com/p/CA3hizlpHvw/embed/",
+      "file": "BLM_PROTESTS_v1.mov",
       "tc": "",
       "hero": false,
-      "episodes": [],
+      "episodes": [
+        {
+          "title": "Part 1",
+          "embed": "https://www.instagram.com/p/CA3hizlpHvw/embed/"
+        },
+        {
+          "title": "Part 2",
+          "embed": "https://www.instagram.com/p/CGk9dfGFxwD/embed/"
+        },
+        {
+          "title": "Part 3",
+          "embed": "https://www.instagram.com/p/CGSOJA5pP5c/embed/"
+        },
+        {
+          "title": "Part 4",
+          "embed": "https://www.instagram.com/p/CFmcqECJhjG/embed/"
+        }
+      ],
       "award": ""
     },
     {
