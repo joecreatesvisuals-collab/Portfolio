@@ -1043,15 +1043,15 @@
       "award": ""
     },
     {
-      "title": "Chelsea",
+      "title": "Chelsea Five Boroughs",
       "brand": "",
-      "client": "",
-      "description": "[Short description of the Chelsea project]",
+      "client": "Chelsea FC",
+      "description": "A five-part Chelsea Football Club series meeting New Yorkers in each of the city’s five boroughs.",
       "contributions": [
-        "[What you edited, e.g. series name, episodes]",
-        "[Your role and what you did on it]"
+        "Edited all five episodes of the series",
+        "Shaped each episode around a single New Yorker and their borough"
       ],
-      "role": "",
+      "role": "Editor",
       "year": "",
       "views": "",
       "viewsEstimated": false,
@@ -1060,13 +1060,34 @@
       "disciplines": [
         "editing"
       ],
-      "still": "",
+      "still": "https://i.ytimg.com/vi/Ku8jsaVzRHg/hqdefault.jpg",
       "loop": "",
-      "embed": "",
-      "file": "CHELSEA_EDIT_v1.mov",
+      "embed": "https://www.youtube.com/embed/Ku8jsaVzRHg",
+      "file": "CHELSEA_FIVE_BOROUGHS_v1.mov",
       "tc": "",
       "hero": false,
-      "episodes": [],
+      "episodes": [
+        {
+          "title": "Ep. 1 · Candice in Brooklyn",
+          "embed": "https://www.youtube.com/embed/Ku8jsaVzRHg"
+        },
+        {
+          "title": "Ep. 2 · Joseph in Manhattan",
+          "embed": "https://www.youtube.com/embed/jt8DcMLK8Sc"
+        },
+        {
+          "title": "Ep. 3 · TY in Queens",
+          "embed": "https://www.youtube.com/embed/CftvaTEjMzE"
+        },
+        {
+          "title": "Ep. 4 · Tunmise in Staten Island",
+          "embed": "https://www.youtube.com/embed/L1Zf2qzjJ6E"
+        },
+        {
+          "title": "Ep. 5 · Edgar in the Bronx",
+          "embed": "https://www.youtube.com/embed/p4GcWrgKuOU"
+        }
+      ],
       "award": ""
     }
   ]
