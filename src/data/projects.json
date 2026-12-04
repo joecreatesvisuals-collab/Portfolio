@@ -989,12 +989,12 @@
       "title": "Milk Street Kitchen",
       "brand": "",
       "client": "Milk Street",
-      "description": "Cooking video for Christopher Kimball's Milk Street.",
+      "description": "Episodes of Milk Street TV, the cooking series from Christopher Kimball's Milk Street.",
       "contributions": [
-        "[What you edited, e.g. series name, episodes]",
-        "[Your role and what you did on it]"
+        "Edited episodes of Milk Street TV across Seasons 3 and 5",
+        "Cut location episodes filmed in Venice, Italy, and Paris"
       ],
-      "role": "",
+      "role": "Editor",
       "year": "",
       "views": "",
       "viewsEstimated": false,
@@ -1003,13 +1003,26 @@
       "disciplines": [
         "editing"
       ],
-      "still": "",
+      "still": "/media/milk-street.jpg",
       "loop": "",
-      "embed": "",
+      "embed": "https://www.youtube.com/embed/e2b1OIj6pVw",
       "file": "MILK_STREET_KITCHEN_EDIT_v1.mov",
       "tc": "",
       "hero": false,
-      "episodes": [],
+      "episodes": [
+        {
+          "title": "Everyday Venice · Season 5, Episode 10",
+          "embed": "https://www.youtube.com/embed/e2b1OIj6pVw"
+        },
+        {
+          "title": "Italian Classics · Season 3, Episode 8",
+          "embed": "https://www.youtube.com/embed/dvP7E4NiOJY"
+        },
+        {
+          "title": "Baking in Paris · Season 3, Episode 4",
+          "embed": "https://www.youtube.com/embed/dEm9y6mUmow"
+        }
+      ],
       "award": ""
     },
     {
