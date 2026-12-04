@@ -24,6 +24,7 @@ import site from '../data/site.json';
         <div class="ctas">
           <a class="pill pill--solid" href={`mailto:${site.email}`}>Get in touch</a>
           <a class="pill pill--ghost" href="/work">See the work →</a>
+          {site.linkedin && <a class="pill pill--ghost" href={site.linkedin} rel="me noopener" target="_blank">LinkedIn ↗</a>}
         </div>
       </div>
       <figure class="photo">

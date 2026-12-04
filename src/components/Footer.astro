@@ -11,6 +11,7 @@ const year = new Date().getFullYear();
     <span>{site.location}</span>
     <nav aria-label="Social" class="social">
       <a href={site.instagram} rel="me noopener" target="_blank">Instagram {site.instagramHandle}</a>
+      {site.linkedin && <a href={site.linkedin} rel="me noopener" target="_blank">LinkedIn</a>}
       <a href={`mailto:${site.email}`}>Email</a>
     </nav>
     <span class="copy">© {year} {site.name}</span>
