@@ -16,20 +16,6 @@
       "tileBg": "#000000"
     },
     {
-      "slug": "editing",
-      "archived": false,
-      "title": "Editing",
-      "sub": "YouTube series · A decade of edits",
-      "foot": "Cutting · Story",
-      "intro": "A decade of cutting YouTube series, from Hot Ones to in-house brand series.",
-      "base": "#1f7a8c",
-      "glowA": "#7dffd6",
-      "glowB": "#3f4fe8",
-      "loop": "",
-      "image": "/media/editing-tile.jpg",
-      "imagePos": "45% 35%"
-    },
-    {
       "slug": "filmmaker",
       "title": "Filmmaker",
       "sub": "Documentary · Series",
@@ -44,16 +30,18 @@
       "imagePos": "50% 35%"
     },
     {
-      "slug": "colorist",
-      "title": "Colorist",
-      "sub": "Grades · Looks",
-      "foot": "Final results",
-      "intro": "Final grades across sports, shows, covers, and documentary.",
-      "base": "#b04f8f",
-      "glowA": "#f7a36a",
-      "glowB": "#6a3fd0",
+      "slug": "editing",
+      "archived": false,
+      "title": "Editing",
+      "sub": "YouTube series · A decade of edits",
+      "foot": "Cutting · Story",
+      "intro": "A decade of cutting YouTube series, from Hot Ones to in-house brand series.",
+      "base": "#1f7a8c",
+      "glowA": "#7dffd6",
+      "glowB": "#3f4fe8",
       "loop": "",
-      "archived": true
+      "image": "/media/editing-tile.jpg",
+      "imagePos": "45% 35%"
     },
     {
       "slug": "reel",
@@ -68,6 +56,18 @@
       "archived": false,
       "image": "/media/reel-tile.jpg",
       "imagePos": "74% 30%"
+    },
+    {
+      "slug": "colorist",
+      "title": "Colorist",
+      "sub": "Grades · Looks",
+      "foot": "Final results",
+      "intro": "Final grades across sports, shows, covers, and documentary.",
+      "base": "#b04f8f",
+      "glowA": "#f7a36a",
+      "glowB": "#6a3fd0",
+      "loop": "",
+      "archived": true
     }
   ],
   "projects": [
