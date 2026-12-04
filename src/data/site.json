@@ -166,7 +166,7 @@
     }
   ],
   "notice": {
-    "enabled": true,
+    "enabled": false,
     "key": "2026-10",
     "version": "0.9",
     "title": "Still in the edit.",
