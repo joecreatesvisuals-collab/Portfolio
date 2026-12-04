@@ -726,18 +726,18 @@
       ],
       "still": "/media/roads-to-roam.jpg",
       "loop": "",
-      "embed": "https://www.youtube.com/embed/videoseries?list=PLVSyCsoPIwBs",
+      "embed": "https://www.youtube.com/embed/mURhxDm6-7o",
       "file": "ROADS_TO_ROAM_ALASKA_DAY04.mov",
       "tc": "",
       "hero": true,
       "episodes": [
         {
-          "title": "Daily episodes (full playlist)",
-          "embed": "https://www.youtube.com/embed/videoseries?list=PLVSyCsoPIwBs"
-        },
-        {
           "title": "The documentary",
           "embed": "https://www.youtube.com/embed/mURhxDm6-7o"
+        },
+        {
+          "title": "Daily episodes (full playlist)",
+          "embed": "https://www.youtube.com/embed/videoseries?list=PLVSyCsoPIwBs"
         }
       ],
       "award": ""
