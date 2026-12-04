@@ -26,7 +26,8 @@ const projects = data.projects
           ];
     if (p.episodeCount) bits.push(`${p.episodeCountEstimated ? '~' : ''}${p.episodeCount} episodes`);
     else if (eps.length) bits.push(`${eps.length} episodes`);
-    return { ...p, i, eps, embed, sub: bits.filter(Boolean).join(' · ') };
+    const slug = p.title.toLowerCase().normalize('NFKD').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+    return { ...p, i, eps, embed, slug, sub: bits.filter(Boolean).join(' · ') };
   });
 
 const AWARD_ICON = '★';
@@ -100,7 +101,7 @@ for (const p of projects) {
     )}
 
     {!isReel && projects.map(({ i, ...p }) => (
-      <dialog id={`p-${i}`} class="viewer" aria-labelledby={`p-${i}-t`}>
+      <dialog id={`p-${i}`} data-slug={p.slug} class="viewer" aria-labelledby={`p-${i}-t`}>
         <div class="v-bar">
           <span class="v-crumbs">
             <span>{site.name}</span><span aria-hidden="true">/</span><span>{d.title}</span>
@@ -184,6 +185,7 @@ for (const p of projects) {
       const frame = dlg.querySelector<HTMLIFrameElement>('iframe[data-src]');
       if (frame && !frame.src) frame.src = frame.dataset.src!;
       dlg.showModal();
+      if (dlg.dataset.slug) history.replaceState(null, '', '#' + dlg.dataset.slug);
     });
   });
   document.querySelectorAll<HTMLDialogElement>('dialog.viewer').forEach((dlg) => {
@@ -203,8 +205,19 @@ for (const p of projects) {
       // Stop playback when the viewer closes.
       const frame = dlg.querySelector<HTMLIFrameElement>('iframe');
       if (frame && frame.src) frame.src = frame.src;
+      if (location.hash) history.replaceState(null, '', location.pathname + location.search);
     });
   });
+  // Deep links: /work/<page>#<project-slug> opens that project's viewer.
+  const openFromHash = () => {
+    const slug = decodeURIComponent(location.hash.slice(1));
+    if (!slug) return;
+    const dlg = document.querySelector<HTMLDialogElement>(`dialog.viewer[data-slug="${CSS.escape(slug)}"]`);
+    if (!dlg || dlg.open) return;
+    document.querySelector<HTMLButtonElement>(`[data-open="${dlg.id}"]`)?.click();
+  };
+  openFromHash();
+  window.addEventListener('hashchange', openFromHash);
 </script>
 
 <style>
