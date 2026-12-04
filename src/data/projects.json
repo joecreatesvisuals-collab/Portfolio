@@ -904,6 +904,47 @@
       "award": ""
     },
     {
+      "title": "Graffiti Project",
+      "brand": "",
+      "client": "graff PHL",
+      "description": "Bombing Philly, a series for graff PHL following graffiti writers through Philadelphia.",
+      "contributions": [
+        "Shot the Bombing Philly series on the streets of Philadelphia",
+        "Edited each episode"
+      ],
+      "role": "Filmmaker & Editor",
+      "year": "",
+      "views": "",
+      "viewsEstimated": false,
+      "episodeCount": 0,
+      "episodeCountEstimated": false,
+      "disciplines": [
+        "filmmaker",
+        "editing"
+      ],
+      "still": "/media/graffiti-project.jpg",
+      "loop": "",
+      "embed": "https://www.youtube.com/embed/8lcUmz2qHc4",
+      "file": "GRAFFITI_PROJECT_v1.mov",
+      "tc": "",
+      "hero": false,
+      "episodes": [
+        {
+          "title": "Bombing Philly · 20 Minutes on Broad Street w/ Bate & LR",
+          "embed": "https://www.youtube.com/embed/8lcUmz2qHc4"
+        },
+        {
+          "title": "Bombing Philly · Bphor, Shoba, Wacko",
+          "embed": "https://www.youtube.com/embed/UJe0FQZgAcM"
+        },
+        {
+          "title": "Bombing Philly · Caem, Kaex, Oban, Rame",
+          "embed": "https://www.youtube.com/embed/Usg4AiN0wMw"
+        }
+      ],
+      "award": ""
+    },
+    {
       "title": "Vibey Edits",
       "brand": "",
       "client": "",
