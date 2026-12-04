@@ -968,10 +968,10 @@
       "award": ""
     },
     {
-      "title": "Figurati Designs",
+      "title": "Roads to Roam",
       "brand": "",
       "client": "Figurati Designs",
-      "description": "Edits for Figurati Designs, the client behind the Roads to Roam motorcycle series.",
+      "description": "A motorcycle documentary series for Figurati Designs, following the ride from South Dakota to Alaska.",
       "contributions": [
         "Edited every episode of the Roads to Roam: Alaska series for Figurati Designs",
         "Cut and released episodes daily from the road"
@@ -988,7 +988,7 @@
       "still": "/media/figurati-designs.jpg",
       "loop": "",
       "embed": "https://www.youtube.com/embed/videoseries?list=PLVSyCsoPIwBs",
-      "file": "FIGURATI_DESIGNS_EDIT_v1.mov",
+      "file": "ROADS_TO_ROAM_EDIT_v1.mov",
       "tc": "",
       "hero": false,
       "episodes": [],
