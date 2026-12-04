@@ -797,12 +797,13 @@
       "title": "Transmissions from the Bay",
       "brand": "",
       "client": "",
-      "description": "[Short description of the project]",
+      "description": "A documentary series centered around San Francisco.",
       "contributions": [
-        "[Your role, e.g. Director, DP, Editor]",
-        "[What you did on it]"
+        "Created the series",
+        "Filmmaker: shoots and directs each piece",
+        "Edits every episode"
       ],
-      "role": "",
+      "role": "Creator, Filmmaker & Editor",
       "year": "",
       "views": "",
       "viewsEstimated": false,
