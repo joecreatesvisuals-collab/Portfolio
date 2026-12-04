@@ -931,15 +931,15 @@
       "award": ""
     },
     {
-      "title": "Variety",
+      "title": "Variety: Making a Scene",
       "brand": "",
       "client": "Variety",
-      "description": "Video for Variety, the entertainment industry publication covering film, TV, and music.",
+      "description": "Variety's series breaking down how filmmakers and actors build a single scene.",
       "contributions": [
-        "[What you edited, e.g. series name, episodes]",
-        "[Your role and what you did on it]"
+        "Edited episodes of Making a Scene for Variety",
+        "Episodes include Richard Gadd and Jamie Bell on Half Man and Ron Howard on The Studio"
       ],
-      "role": "",
+      "role": "Editor",
       "year": "",
       "views": "",
       "viewsEstimated": false,
@@ -948,13 +948,22 @@
       "disciplines": [
         "editing"
       ],
-      "still": "",
+      "still": "https://i.ytimg.com/vi/b5AGyrlaAcY/hqdefault.jpg",
       "loop": "",
-      "embed": "",
-      "file": "VARIETY_EDIT_v1.mov",
+      "embed": "https://www.youtube.com/embed/b5AGyrlaAcY",
+      "file": "VARIETY_MAKING_A_SCENE_v1.mov",
       "tc": "",
       "hero": false,
-      "episodes": [],
+      "episodes": [
+        {
+          "title": "Richard Gadd & Jamie Bell · Half Man",
+          "embed": "https://www.youtube.com/embed/b5AGyrlaAcY"
+        },
+        {
+          "title": "Ron Howard & Seth Rogen · The Studio",
+          "embed": "https://www.youtube.com/embed/OyCFRqkxOqg"
+        }
+      ],
       "award": ""
     },
     {
